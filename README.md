@@ -1,44 +1,49 @@
 # Hi, I'm raicug
 
-C/C++ developer focused on low-level programming and performance. I like building things from scratch to understand how they actually work under the hood.
+C/C++ developer with a focus on low-level programming, systems development, and performance. I enjoy building things from scratch and understanding how they work internally.
 
 ## About Me
 
-- Mainly C/C++, with TypeScript, HTML & CSS for web projects
-- Interested in systems, engines, and how software talks to hardware
-- Basic Java experience and a decent grasp of reverse engineering
-- I'd rather experiment than read theory - build, break, fix, repeat
-- Always trying to write cleaner, more efficient code
+- Primarily C/C++, alongside TypeScript, HTML and CSS
+- Interested in systems programming, game engines, and software architecture
+- Experience with reverse engineering and low-level Windows development
+- Prefer hands-on experimentation over theory
+- Focused on writing clean, efficient, and maintainable software
 
 ## Projects
 
-- **[luna](https://github.com/raicug/luna)** - C++20 Luau binding library
-- **[farcal-framework](https://github.com/raicug/farcal-framework)** - early-stage C++20 immediate-mode UI framework for Windows, with a Win32 window layer and DirectX 10/11 backends
-- **[farcal-engine](https://github.com/raicug/farcal-engine)** *(archive)* - educational game engine project
-- **[Q-LIT](https://github.com/raicug/Q-LIT)** *(archive)* - header-only C++ utility that obfuscates string literals at compile time using XOR encoding
-- **[GMOD-Offset-Dumper](https://github.com/raicug/GMOD-Offset-Dumper)** *(archive)* - offset/netvar dumper for Garry's Mod x64
+- **[luna](https://github.com/raicug/luna)** — Modern C++20 binding library for Luau.
+- **[farcal-framework](https://github.com/raicug/farcal-framework)** — C++20 immediate-mode UI framework for Windows, featuring Win32 and DirectX 10/11 backends.
+- **[farcal-engine](https://github.com/raicug/farcal-engine)** — Experimental game engine. *(Archived)*
+- **[Q-LIT](https://github.com/raicug/Q-LIT)** — Header-only compile-time string obfuscation library. *(Archived)*
+- **[GMOD-Offset-Dumper](https://github.com/raicug/GMOD-Offset-Dumper)** — Offset and netvar dumper for Garry's Mod x64. *(Archived)*
 
-## Stats
+## Websites
+
+| Project | Description | Website |
+| :--- | :--- | :--- |
+| **IMForge** | Visual interface design and code generation for Dear ImGui. | [imforge.dev](https://imforge.dev) |
+| **Nexorin AI** | AI platform. | [ai.nexorin.xyz](https://ai.nexorin.xyz) |
+
+## GitHub Stats
 
 <div align="center">
-  <a href="https://github-stats-extended.vercel.app/api?username=raicug">
   <picture>
     <source
       srcset="https://github-stats-extended.vercel.app/api?username=raicug&theme=dark_github"
       media="(prefers-color-scheme: dark)"
     />
-    <img src="https://github-stats-extended.vercel.app/api?username=raicug&theme=light_github" />
+    <img src="https://github-stats-extended.vercel.app/api?username=raicug&theme=light_github" alt="GitHub Stats" />
   </picture>
-</a>
   <picture>
     <source
       srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=raicug&langs_count=4&theme=dark_github"
       media="(prefers-color-scheme: dark)"
     />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=raicug&langs_count=4&theme=light_github" alt="Top Langs" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=raicug&langs_count=4&theme=light_github" alt="Top Languages" />
   </picture>
 </div>
-  
-## License / Use
 
-Unless stated otherwise in a specific repo, my code is MIT licensed. Credit is appreciated if you use my work, but not required.
+## Licensing
+
+Unless stated otherwise, my projects are licensed under the MIT License. Credit is appreciated but not required beyond the terms of the applicable license.
