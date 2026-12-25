@@ -23,7 +23,6 @@ C/C++ developer with a focus on low-level programming, systems development, and 
 | Project | Description | Website |
 | :--- | :--- | :--- |
 | **IMForge** | Visual interface design and code generation for Dear ImGui. | [imforge.dev](https://imforge.dev) |
-| **Nexorin AI** | AI platform. | [ai.nexorin.xyz](https://ai.nexorin.xyz) |
 
 ## GitHub Stats
 
