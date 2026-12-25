@@ -12,8 +12,9 @@ C/C++ developer with a focus on low-level programming, systems development, and 
 
 ## Projects
 
+- **[Foresail](https://github.com/raicug/Foresail)** — Desktop app for Windows that runs Claude Code, Codex and other coding agents in one place.
 - **[luna](https://github.com/raicug/luna)** — Modern C++20 binding library for Luau.
-- **[farcal-framework](https://github.com/raicug/farcal-framework)** — C++20 immediate-mode UI framework for Windows, featuring Win32 and DirectX 10/11 backends.
+- **[farcal-framework](https://github.com/raicug/farcal-framework)** — C++20 immediate-mode UI framework for Windows, featuring Win32 and DirectX 10/11 backends. *(Archived)*
 - **[farcal-engine](https://github.com/raicug/farcal-engine)** — Experimental game engine. *(Archived)*
 - **[Q-LIT](https://github.com/raicug/Q-LIT)** — Header-only compile-time string obfuscation library. *(Archived)*
 - **[GMOD-Offset-Dumper](https://github.com/raicug/GMOD-Offset-Dumper)** — Offset and netvar dumper for Garry's Mod x64. *(Archived)*
